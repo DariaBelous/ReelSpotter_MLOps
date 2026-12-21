@@ -1,0 +1,46 @@
+name: ReelSpotter
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.10"
+      - name: Обучение и тесты
+        run: |
+          python -m pip install -r requirements-test.txt
+          python train.py
+          python -m pytest -q
+      - name: Проверка качества
+        run: |
+          python release.py baseline
+          python release.py candidate
+          if result=$(python release.py candidate --degraded 2>&1); then
+            echo "Ухудшенная версия прошла проверку"
+            exit 1
+          fi
+          echo "$result"
+          grep -q 'Выпуск заблокирован' <<< "$result"
+      - name: Сборка образа
+        run: docker build -t reelspotter:1.0 .
+      - name: Выпуск и откат
+        run: |
+          for variant in baseline candidate baseline; do
+            container=$(docker run -d --cpus=1 --memory=512m -p 127.0.0.1:8000:8000 -e MODEL_VARIANT="$variant" reelspotter:1.0)
+            if ! python smoke.py "$variant"; then
+              docker logs "$container"
+              docker rm -f "$container"
+              exit 1
+            fi
+            docker rm -f "$container"
+          done

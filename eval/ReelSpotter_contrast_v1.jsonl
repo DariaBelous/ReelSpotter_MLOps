@@ -1,0 +1,20 @@
+{"id": "contrast_01", "text": "у причала нет лодок", "labels": ["HINT"], "category": "detail", "expected_status": 200}
+{"id": "contrast_02", "text": "на фасаде вообще нет окон", "labels": ["HINT"], "category": "detail", "expected_status": 200}
+{"id": "contrast_03", "text": "слева не башня а труба", "labels": ["HINT"], "category": "detail", "expected_status": 200}
+{"id": "contrast_04", "text": "там указатели не на русском", "labels": ["HINT"], "category": "detail", "expected_status": 200}
+{"id": "contrast_05", "text": "у дороги нет разметки, может это в Албании?", "labels": ["HINT", "HYPOTHESIS"], "category": "detail", "expected_status": 200}
+{"id": "contrast_06", "text": "нет, не угадал с районом", "labels": ["NEGATIVE"], "category": "rejection", "expected_status": 200}
+{"id": "contrast_07", "text": "неа, точно не Неаполь", "labels": ["NEGATIVE"], "category": "rejection", "expected_status": 200}
+{"id": "contrast_08", "text": "нет, посмотри на форму фонарей", "labels": ["NEGATIVE", "HINT"], "category": "rejection", "expected_status": 200}
+{"id": "contrast_09", "text": "нет, я думаю это Вильнюс", "labels": ["NEGATIVE", "HYPOTHESIS"], "category": "rejection", "expected_status": 200}
+{"id": "contrast_10", "text": "с парком угадал, а со станцией нет", "labels": ["POSITIVE", "NEGATIVE"], "category": "rejection", "expected_status": 200}
+{"id": "contrast_11", "text": "а ты как догадался по одному кадру?", "labels": ["OTHER"], "category": "service", "expected_status": 200}
+{"id": "contrast_12", "text": "как сохранить результат в телефоне?", "labels": ["OTHER"], "category": "service", "expected_status": 200}
+{"id": "contrast_13", "text": "у меня не осталось других фотографий", "labels": ["OTHER"], "category": "service", "expected_status": 200}
+{"id": "contrast_14", "text": "почему так долго ищет?", "labels": ["OTHER"], "category": "service", "expected_status": 200}
+{"id": "contrast_15", "text": "да, совпало! как ты понял?", "labels": ["POSITIVE"], "category": "other_intents", "expected_status": 200}
+{"id": "contrast_16", "text": "посмотри на герб, похоже на Варшаву", "labels": ["HINT", "HYPOTHESIS"], "category": "other_intents", "expected_status": 200}
+{"id": "contrast_17", "text": "все так, давай теперь найдем другой замок", "labels": ["POSITIVE", "NEW_PLACE"], "category": "other_intents", "expected_status": 200}
+{"id": "contrast_18", "text": "сейчас закину еще фотку того же фонтана сзади", "labels": ["NEW_ANGLE", "PHOTO_OFFER"], "category": "other_intents", "expected_status": 200}
+{"id": "contrast_19", "text": "это все та же набережная, я перешла дорогу", "labels": ["NEW_ANGLE"], "category": "other_intents", "expected_status": 200}
+{"id": "contrast_20", "text": "а вдруг это где-нибудь в Тунисе?", "labels": ["HYPOTHESIS"], "category": "other_intents", "expected_status": 200}

@@ -1,0 +1,121 @@
+{
+  "airflow": "3.3.2",
+  "dag_id": "reelspotter",
+  "dependencies": {
+    "prepare": [],
+    "evaluate": [
+      "prepare"
+    ],
+    "validate": [
+      "evaluate"
+    ],
+    "publish": [
+      "validate"
+    ]
+  },
+  "min_micro_f1": 0.75,
+  "runs": [
+    {
+      "scenario": "normal",
+      "run_id": "manual__2026-12-18T11:44:12.120368+00:00",
+      "state": "success",
+      "tasks": {
+        "prepare": "success",
+        "evaluate": "success",
+        "validate": "success",
+        "publish": "success"
+      },
+      "versions": {
+        "code_sha256": "a6a386766baa63f4f4967610a4ac3a359e7e8cd829aa56302ba2f69a298c6497",
+        "train_sha256": "7c6caf0677f13af74b0cdf669d3e5abc3c26cdca9ed3d24d55d7b2d9893e98bb",
+        "eval_sha256": "c64f274403dbd0e07aa9d11aa8ba1633e747f1f028642ba0a0e3ec7ecfef9d90"
+      },
+      "models": {
+        "baseline": {
+          "run_id": "3c6c741adb244bd79f94f1af519d00ab",
+          "threshold": 0.0,
+          "micro_f1": 0.8771929824561403
+        },
+        "candidate": {
+          "run_id": "177950b5f955416ab6f7adc986da36ba",
+          "threshold": -0.1,
+          "micro_f1": 0.9811320754716981
+        }
+      },
+      "selected": "candidate",
+      "published": true,
+      "release_files_changed": true,
+      "champion_version": 6,
+      "champion_run_id": "177950b5f955416ab6f7adc986da36ba",
+      "predictions_sha256": "ad8dd9d9dd3efa1f44a44537a4339d4d5cd9d358f1e2d190c712f970651449a3"
+    },
+    {
+      "scenario": "degraded",
+      "run_id": "manual__2026-12-18T11:44:20.841867+00:00",
+      "state": "failed",
+      "tasks": {
+        "prepare": "success",
+        "evaluate": "success",
+        "validate": "failed",
+        "publish": "upstream_failed"
+      },
+      "versions": {
+        "code_sha256": "a6a386766baa63f4f4967610a4ac3a359e7e8cd829aa56302ba2f69a298c6497",
+        "train_sha256": "7c6caf0677f13af74b0cdf669d3e5abc3c26cdca9ed3d24d55d7b2d9893e98bb",
+        "eval_sha256": "c64f274403dbd0e07aa9d11aa8ba1633e747f1f028642ba0a0e3ec7ecfef9d90"
+      },
+      "models": {
+        "baseline": {
+          "run_id": "fed62ab23c7d494eadc3d5cc47b0d0b5",
+          "threshold": 2.0,
+          "micro_f1": 0.3181818181818182
+        },
+        "candidate": {
+          "run_id": "89abaa9179d246b6a2a3c46c037eb331",
+          "threshold": 2.0,
+          "micro_f1": 0.13636363636363635
+        }
+      },
+      "selected": null,
+      "published": false,
+      "release_files_changed": false,
+      "champion_version": 6,
+      "champion_run_id": "177950b5f955416ab6f7adc986da36ba",
+      "predictions_sha256": "ad8dd9d9dd3efa1f44a44537a4339d4d5cd9d358f1e2d190c712f970651449a3"
+    },
+    {
+      "scenario": "repeat",
+      "run_id": "manual__2026-12-18T11:44:25.414763+00:00",
+      "state": "success",
+      "tasks": {
+        "prepare": "success",
+        "evaluate": "success",
+        "validate": "success",
+        "publish": "success"
+      },
+      "versions": {
+        "code_sha256": "a6a386766baa63f4f4967610a4ac3a359e7e8cd829aa56302ba2f69a298c6497",
+        "train_sha256": "7c6caf0677f13af74b0cdf669d3e5abc3c26cdca9ed3d24d55d7b2d9893e98bb",
+        "eval_sha256": "c64f274403dbd0e07aa9d11aa8ba1633e747f1f028642ba0a0e3ec7ecfef9d90"
+      },
+      "models": {
+        "baseline": {
+          "run_id": "9cddfdab5fa145c3bf6e55f06c4523b0",
+          "threshold": 0.0,
+          "micro_f1": 0.8771929824561403
+        },
+        "candidate": {
+          "run_id": "822429413d8a4bcb9f592b2a65b9c1d8",
+          "threshold": -0.1,
+          "micro_f1": 0.9811320754716981
+        }
+      },
+      "selected": "candidate",
+      "published": true,
+      "release_files_changed": true,
+      "champion_version": 7,
+      "champion_run_id": "822429413d8a4bcb9f592b2a65b9c1d8",
+      "predictions_sha256": "ad8dd9d9dd3efa1f44a44537a4339d4d5cd9d358f1e2d190c712f970651449a3"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "experiment": "ReelSpotter",
+  "experiment_id": "1",
+  "versions": {
+    "code_sha256": "a6a386766baa63f4f4967610a4ac3a359e7e8cd829aa56302ba2f69a298c6497",
+    "train_sha256": "7c6caf0677f13af74b0cdf669d3e5abc3c26cdca9ed3d24d55d7b2d9893e98bb",
+    "eval_sha256": "c64f274403dbd0e07aa9d11aa8ba1633e747f1f028642ba0a0e3ec7ecfef9d90"
+  },
+  "runs": {
+    "baseline": {
+      "run_id": "9cddfdab5fa145c3bf6e55f06c4523b0",
+      "model_uri": "models:/m-8100bfff5eaf4cbb844c51cf4132a5f2",
+      "model_sha256": "548e23888685ad37dfc37a05d9538ec681d9ea4bb61429bcba13628ac82bd563",
+      "threshold": 0.0,
+      "micro_f1": 0.8771929824561403,
+      "correct_labels": 25,
+      "extra_labels": 6,
+      "missed_labels": 1,
+      "exact_match": 0.6666666666666666,
+      "exact_count": 12,
+      "valid_count": 18,
+      "multi_exact_count": 6,
+      "multi_count": 7,
+      "rejected": 2,
+      "invalid_count": 2,
+      "passed": true
+    },
+    "candidate": {
+      "run_id": "822429413d8a4bcb9f592b2a65b9c1d8",
+      "model_uri": "models:/m-e78101e26ee64de280a10c29c56cdd40",
+      "model_sha256": "7ea0904f401dcbfe6f68dde9c258d2d1c49c1c00cb3713ee7a4f4970cbfd3751",
+      "threshold": -0.1,
+      "micro_f1": 0.9811320754716981,
+      "correct_labels": 26,
+      "extra_labels": 1,
+      "missed_labels": 0,
+      "exact_match": 0.9444444444444444,
+      "exact_count": 17,
+      "valid_count": 18,
+      "multi_exact_count": 7,
+      "multi_count": 7,
+      "rejected": 2,
+      "invalid_count": 2,
+      "passed": true
+    }
+  },
+  "registry": {
+    "name": "reelspotter-intents",
+    "version": 7,
+    "alias": "champion",
+    "run_id": "822429413d8a4bcb9f592b2a65b9c1d8",
+    "checked_cases": 20,
+    "request": {
+      "request_id": "6e1871ef-a824-471e-a5cc-74ed05b5fccf",
+      "run_id": "822429413d8a4bcb9f592b2a65b9c1d8",
+      "model": "reelspotter-intents",
+      "version": 7,
+      "time_utc": "2026-12-18T11:44:31.708832+00:00",
+      "input_chars": 38,
+      "labels": [
+        "NEGATIVE",
+        "HINT"
+      ],
+      "status": "ok",
+      "latency_ms": 0.568
+    }
+  }
+}

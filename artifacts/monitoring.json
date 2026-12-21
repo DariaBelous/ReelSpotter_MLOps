@@ -1,0 +1,15 @@
+{
+  "version": "candidate-7ea0904f401d",
+  "requests": 22,
+  "status_counts": {
+    "200": 18,
+    "422": 4
+  },
+  "unexpected_statuses": 0,
+  "server_errors": 0,
+  "input_chars": 590,
+  "latency_median_ms": 0.92,
+  "latency_p95_ms": 4.17,
+  "inference_median_ms": 0.526,
+  "cpu_total_ms": 9.635
+}

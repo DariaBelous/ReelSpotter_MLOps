@@ -1,0 +1,20 @@
+{"id": "eval_01", "text": "Все верно, спасибо!", "labels": ["POSITIVE"], "category": "regular", "expected_status": 200}
+{"id": "eval_02", "text": "опять не угадал", "labels": ["NEGATIVE"], "category": "regular", "expected_status": 200}
+{"id": "eval_03", "text": "давай теперь поищем другое место", "labels": ["NEW_PLACE"], "category": "regular", "expected_status": 200}
+{"id": "eval_04", "text": "тот же дом, только сняли со двора", "labels": ["NEW_ANGLE"], "category": "regular", "expected_status": 200}
+{"id": "eval_05", "text": "могу еще скрин кинуть если надо", "labels": ["PHOTO_OFFER"], "category": "regular", "expected_status": 200}
+{"id": "eval_06", "text": "посмотри на надпись у входа", "labels": ["HINT"], "category": "regular", "expected_status": 200}
+{"id": "eval_07", "text": "а может это Будапешт?", "labels": ["HYPOTHESIS"], "category": "regular", "expected_status": 200}
+{"id": "eval_08", "text": "а ссылку на карту можно?", "labels": ["OTHER"], "category": "regular", "expected_status": 200}
+{"id": "eval_09", "text": "неа, на вывеске по-французски написано", "labels": ["NEGATIVE", "HINT"], "category": "regular", "expected_status": 200}
+{"id": "eval_10", "text": "да, угадал! теперь хочу найти другое место", "labels": ["POSITIVE", "NEW_PLACE"], "category": "regular", "expected_status": 200}
+{"id": "eval_11", "text": "есть фото этого же здания с другой стороны, скинуть?", "labels": ["NEW_ANGLE", "PHOTO_OFFER"], "category": "regular", "expected_status": 200}
+{"id": "eval_12", "text": "вижу желтый трамвай, это случайно не Лиссабон?", "labels": ["HINT", "HYPOTHESIS"], "category": "regular", "expected_status": 200}
+{"id": "eval_13", "text": "нет, глянь на флаг. по моему это Хорватия", "labels": ["NEGATIVE", "HINT", "HYPOTHESIS"], "category": "boundary", "expected_status": 200}
+{"id": "eval_14", "text": "со страной ты угадал а вот город нет", "labels": ["POSITIVE", "NEGATIVE"], "category": "boundary", "expected_status": 200}
+{"id": "eval_15", "text": "на остановке нет названия", "labels": ["HINT"], "category": "boundary", "expected_status": 200}
+{"id": "eval_16", "text": "я больше ничего не успела заскринить", "labels": ["OTHER"], "category": "boundary", "expected_status": 200}
+{"id": "eval_17", "text": "ща пришлю фотку, там уже другое метсо", "labels": ["NEW_PLACE", "PHOTO_OFFER"], "category": "boundary", "expected_status": 200}
+{"id": "eval_18", "text": "не угадал... а, стоп, все правильно", "labels": ["POSITIVE"], "category": "boundary", "expected_status": 200}
+{"id": "eval_19", "text": "", "labels": null, "category": "invalid", "expected_status": 422}
+{"id": "eval_20", "text": "   ", "labels": null, "category": "invalid", "expected_status": 422}

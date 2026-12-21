@@ -1,0 +1,103 @@
+{
+  "runtime": "uvicorn",
+  "train_sha256": "7c6caf0677f13af74b0cdf669d3e5abc3c26cdca9ed3d24d55d7b2d9893e98bb",
+  "steps": {
+    "start": {
+      "health": "ok",
+      "predict_status": 200,
+      "intents": [
+        "POSITIVE",
+        "NEW_PLACE"
+      ],
+      "version": "baseline-548e23888685",
+      "request_id": "9b281c70c75e49fba01bea3f3603e005",
+      "empty_status": 422
+    },
+    "release": {
+      "health": "ok",
+      "predict_status": 200,
+      "intents": [
+        "NEW_PLACE"
+      ],
+      "version": "candidate-7ea0904f401d",
+      "request_id": "8e5d3a1d844342ec8eb337029c6a1103",
+      "empty_status": 422
+    },
+    "rollback": {
+      "health": "ok",
+      "predict_status": 200,
+      "intents": [
+        "POSITIVE",
+        "NEW_PLACE"
+      ],
+      "version": "baseline-548e23888685",
+      "request_id": "e296d29b295f4bd4ad25401b91326362",
+      "empty_status": 422
+    },
+    "restore": {
+      "health": "ok",
+      "predict_status": 200,
+      "intents": [
+        "NEW_PLACE"
+      ],
+      "version": "candidate-7ea0904f401d",
+      "request_id": "fec7c28698c84741bb9a40d283389a62",
+      "empty_status": 422
+    }
+  },
+  "previous_docker_check": {
+    "training_data": "v1",
+    "image": "reelspotter:1.0",
+    "image_id": "sha256:56222794f6ba93e92ff9880823ca802e63d5561530ef9acf299c5022c110810f",
+    "platform": "linux/arm64",
+    "engine": "29.10.2",
+    "python": "3.10.22",
+    "base_image": "python:3.10-slim",
+    "base_manifest": "sha256:6f16c98fd47a233f0195fb4e683539a86211c2cea0ba448966612b38789596c9",
+    "package_source": "local wheel index",
+    "image_size_bytes": 407972699,
+    "cpu_limit": 1,
+    "memory_limit_mib": 512,
+    "memory_after_smoke_mib": 83.07,
+    "sha256": {
+      "Dockerfile": "070eb4c3139f7b1ad9e8264d2d05b908432d4cf575445f8617778fcb53fe589b",
+      "app.py": "a4a3eb9bc1ce7b3b0c915d15bcfc6894ccb28a2036c7130d6b7e143c2987348c",
+      "requirements-api.txt": "92c65e9a9d6d4f70a0c335309dd80fe249f59edc7455f3f0c18461f1f1155b7b",
+      "models/baseline.joblib": "e5da4b93aad020a74c084d82cdfa8adb62788508a7a50560e37790bfcff0a0fc",
+      "models/candidate.joblib": "fb981eb2e71de6b1f38d9f2832e973f588b6160bee6a49ea26fe8274f9a7c377"
+    },
+    "steps": {
+      "release": {
+        "health": "ok",
+        "predict_status": 200,
+        "intents": [
+          "NEW_PLACE"
+        ],
+        "version": "candidate-fb981eb2e71d",
+        "request_id": "c4666085acb241dc8e6e9e0e4e449ef0",
+        "empty_status": 422
+      },
+      "rollback": {
+        "health": "ok",
+        "predict_status": 200,
+        "intents": [
+          "POSITIVE",
+          "NEW_PLACE"
+        ],
+        "version": "baseline-e5da4b93aad0",
+        "request_id": "dec132871eb8416691a36dc3dd47c04c",
+        "empty_status": 422
+      },
+      "restore": {
+        "health": "ok",
+        "predict_status": 200,
+        "intents": [
+          "NEW_PLACE"
+        ],
+        "version": "candidate-fb981eb2e71d",
+        "request_id": "0bdd8d56d9c948e0a3678406b4344261",
+        "empty_status": 422
+      }
+    }
+  }
+}

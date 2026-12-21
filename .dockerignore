@@ -1,0 +1,15 @@
+**
+!requirements.txt
+!requirements-api.txt
+!app.py
+!release.py
+!train.py
+!evaluation.py
+!intents.py
+!eval/
+eval/*
+!eval/ReelSpotter_eval_v1.jsonl
+!models/
+models/*
+!models/baseline.joblib
+!models/candidate.joblib

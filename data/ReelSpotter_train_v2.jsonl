@@ -1,0 +1,362 @@
+{"id": "train_001", "text": "на стекле написано saída", "labels": ["HINT"]}
+{"id": "train_002", "text": "нет это вход в метро", "labels": ["NEGATIVE", "HINT"]}
+{"id": "train_003", "text": "ни один из этих вариантов не подходит", "labels": ["NEGATIVE"]}
+{"id": "train_004", "text": "давай я тебе еще скриншот сделаю", "labels": ["PHOTO_OFFER"]}
+{"id": "train_005", "text": "ты ошибся", "labels": ["NEGATIVE"]}
+{"id": "train_006", "text": "вот еще одно место хочу найти, отправлю кадр из видео", "labels": ["NEW_PLACE", "PHOTO_OFFER"]}
+{"id": "train_007", "text": "угадал, давай к следующему месту", "labels": ["POSITIVE", "NEW_PLACE"]}
+{"id": "train_008", "text": "смотри что на автобусе написано", "labels": ["HINT"]}
+{"id": "train_009", "text": "все сходится, только что проверил", "labels": ["POSITIVE"]}
+{"id": "train_010", "text": "мимо, могу отправить еще один кадр", "labels": ["NEGATIVE", "PHOTO_OFFER"]}
+{"id": "train_011", "text": "не туда", "labels": ["NEGATIVE"]}
+{"id": "train_012", "text": "нет, это на побережье. кинуть еще один скрин?", "labels": ["NEGATIVE", "PHOTO_OFFER", "HINT"]}
+{"id": "train_013", "text": "Тбилиси", "labels": ["HINT"]}
+{"id": "train_014", "text": "не угадал. тут просто с другого угла снято", "labels": ["NEGATIVE", "NEW_ANGLE"]}
+{"id": "train_015", "text": "давай, отправлю кадр получше", "labels": ["POSITIVE", "PHOTO_OFFER"]}
+{"id": "train_016", "text": "скину этот же дом сзади, там номер видно", "labels": ["NEW_ANGLE", "PHOTO_OFFER", "HINT"]}
+{"id": "train_017", "text": "нет, могу еще снять с другой стороны", "labels": ["NEGATIVE", "NEW_ANGLE", "PHOTO_OFFER"]}
+{"id": "train_018", "text": "я там была, точно не оно", "labels": ["NEGATIVE"]}
+{"id": "train_019", "text": "можно просто ссылку на рилс?", "labels": ["OTHER"]}
+{"id": "train_020", "text": "я случайно удалила фотку", "labels": ["OTHER"]}
+{"id": "train_021", "text": "не то. мне кажется на Таллин похоже", "labels": ["NEGATIVE", "HYPOTHESIS"]}
+{"id": "train_022", "text": "Угадал!", "labels": ["POSITIVE"]}
+{"id": "train_023", "text": "не угадал( у меня есть еще фотка", "labels": ["NEGATIVE", "PHOTO_OFFER"]}
+{"id": "train_024", "text": "сек, скину теперь уже с другого пляжа", "labels": ["NEW_PLACE", "PHOTO_OFFER"]}
+{"id": "train_025", "text": "а на Мальту не похоже?", "labels": ["HYPOTHESIS"]}
+{"id": "train_026", "text": "похоже на Батуми", "labels": ["HYPOTHESIS"]}
+{"id": "train_027", "text": "мимо, а Дубровник не подходит?", "labels": ["NEGATIVE", "HYPOTHESIS"]}
+{"id": "train_028", "text": "да, это в Стамбуле", "labels": ["POSITIVE", "HINT"]}
+{"id": "train_029", "text": "сейчас найду кадр почетче и скину", "labels": ["PHOTO_OFFER"]}
+{"id": "train_030", "text": "Даааа 😭", "labels": ["POSITIVE"]}
+{"id": "train_031", "text": "в кадре есть канатная дорога. а это не Сочи?", "labels": ["HINT", "HYPOTHESIS"]}
+{"id": "train_032", "text": "на фоне объявляют следующую станцию на немецком", "labels": ["HINT"]}
+{"id": "train_033", "text": "да, а теперь давай еще одно место найдем", "labels": ["POSITIVE", "NEW_PLACE"]}
+{"id": "train_034", "text": "неверно", "labels": ["NEGATIVE"]}
+{"id": "train_035", "text": "не Италия, это юг Франции", "labels": ["NEGATIVE", "HINT"]}
+{"id": "train_036", "text": "ты по названию файла определяешь или как", "labels": ["OTHER"]}
+{"id": "train_037", "text": "есть фото из другого города, показать?", "labels": ["NEW_PLACE", "PHOTO_OFFER"]}
+{"id": "train_038", "text": "там вроде польские буквы", "labels": ["HINT"]}
+{"id": "train_039", "text": "это в азиатской части", "labels": ["HINT"]}
+{"id": "train_040", "text": "всё, с этим разобрались. давай другое место", "labels": ["NEW_PLACE"]}
+{"id": "train_041", "text": "это уже новое место, тут на заднем плане стадион", "labels": ["NEW_PLACE", "HINT"]}
+{"id": "train_042", "text": "неа я думаю это Питер", "labels": ["NEGATIVE", "HYPOTHESIS"]}
+{"id": "train_043", "text": "может это в Мексике? есть еще фото если что", "labels": ["PHOTO_OFFER", "HYPOTHESIS"]}
+{"id": "train_044", "text": "здесь я с другой стороны зашла", "labels": ["NEW_ANGLE"]}
+{"id": "train_045", "text": "здесь с другой стороны и видно что это церковь", "labels": ["NEW_ANGLE", "HINT"]}
+{"id": "train_046", "text": "у меня два скрина осталось", "labels": ["PHOTO_OFFER"]}
+{"id": "train_047", "text": "могу прислать другой ракурс", "labels": ["NEW_ANGLE", "PHOTO_OFFER"]}
+{"id": "train_048", "text": "я вообще не помню где это", "labels": ["OTHER"]}
+{"id": "train_049", "text": "угадал, это музей Орсе", "labels": ["POSITIVE", "HINT"]}
+{"id": "train_050", "text": "погоди, на втором фото другой ресторан", "labels": ["NEW_PLACE"]}
+{"id": "train_051", "text": "правильно", "labels": ["POSITIVE"]}
+{"id": "train_052", "text": "на этом кадре тот же вокзал, слева часы", "labels": ["NEW_ANGLE", "HINT"]}
+{"id": "train_053", "text": "нет спасибо, хватит", "labels": ["NEGATIVE"]}
+{"id": "train_054", "text": "нет, надпись на греческом", "labels": ["NEGATIVE", "HINT"]}
+{"id": "train_055", "text": "посмотри внимательно на крышу плиз", "labels": ["HINT"]}
+{"id": "train_056", "text": "мб в Польше", "labels": ["HYPOTHESIS"]}
+{"id": "train_057", "text": "Слушай а Турция как вариант?", "labels": ["HYPOTHESIS"]}
+{"id": "train_058", "text": "это Стамбул, мне бы район понять", "labels": ["HINT"]}
+{"id": "train_059", "text": "вроде бы Дания, флаг красный с белым крестом", "labels": ["HINT", "HYPOTHESIS"]}
+{"id": "train_060", "text": "из двух вариантов первый мимо, второй прямо в точку", "labels": ["POSITIVE", "NEGATIVE"]}
+{"id": "train_061", "text": "мимо. там же название улицы видно", "labels": ["NEGATIVE", "HINT"]}
+{"id": "train_062", "text": "это точно не Вена. может Зальцбург?", "labels": ["NEGATIVE", "HYPOTHESIS"]}
+{"id": "train_063", "text": "Здесь уже совсем другой город", "labels": ["NEW_PLACE"]}
+{"id": "train_064", "text": "тут уже другая локация, возможно это Босфор", "labels": ["NEW_PLACE", "HYPOTHESIS"]}
+{"id": "train_065", "text": "ты ошибся, подожди я скрин покачественнее отправлю", "labels": ["NEGATIVE", "PHOTO_OFFER"]}
+{"id": "train_066", "text": "не, я теперь хочу другой город поискать", "labels": ["NEGATIVE", "NEW_PLACE"]}
+{"id": "train_067", "text": "ну нет же, обрати внимание на номера машин", "labels": ["NEGATIVE", "HINT"]}
+{"id": "train_068", "text": "Мне кажется, это где-то в Греции", "labels": ["HYPOTHESIS"]}
+{"id": "train_069", "text": "тут с обратной стороны снято", "labels": ["NEW_ANGLE"]}
+{"id": "train_070", "text": "точно! там еще за углом рынок есть", "labels": ["POSITIVE", "HINT"]}
+{"id": "train_071", "text": "новое место", "labels": ["NEW_PLACE"]}
+{"id": "train_072", "text": "может Прага", "labels": ["HYPOTHESIS"]}
+{"id": "train_073", "text": "это все то же здание. может ратуша в Брюсселе?", "labels": ["NEW_ANGLE", "HYPOTHESIS"]}
+{"id": "train_074", "text": "у меня есть скрин где видно название причала", "labels": ["PHOTO_OFFER", "HINT"]}
+{"id": "train_075", "text": "неа давай я тебе еще фото кину", "labels": ["NEGATIVE", "PHOTO_OFFER"]}
+{"id": "train_076", "text": "абсолютно верно", "labels": ["POSITIVE"]}
+{"id": "train_077", "text": "а если это Каппадокия?", "labels": ["HYPOTHESIS"]}
+{"id": "train_078", "text": "шас скину", "labels": ["PHOTO_OFFER"]}
+{"id": "train_079", "text": "на стене карта метро, могу сделать скрин", "labels": ["PHOTO_OFFER", "HINT"]}
+{"id": "train_080", "text": "а сколько тебе времени надо", "labels": ["OTHER"]}
+{"id": "train_081", "text": "это та же улица, тут видно как она называется", "labels": ["NEW_ANGLE", "HINT"]}
+{"id": "train_082", "text": "возможно, это тот отель на Пхукете", "labels": ["HYPOTHESIS"]}
+{"id": "train_083", "text": "у меня больше нет скринов", "labels": ["OTHER"]}
+{"id": "train_084", "text": "не, место одно и то же, я развернулась", "labels": ["NEGATIVE", "NEW_ANGLE"]}
+{"id": "train_085", "text": "а могла я это в Лондоне видеть?", "labels": ["HYPOTHESIS"]}
+{"id": "train_086", "text": "ага все так. на дальнем плане виден порт", "labels": ["POSITIVE", "HINT"]}
+{"id": "train_087", "text": "нет, еще раз попробуй", "labels": ["NEGATIVE"]}
+{"id": "train_088", "text": "мимо, я думаю это в Швеции. там флаг желто-синий", "labels": ["NEGATIVE", "HINT", "HYPOTHESIS"]}
+{"id": "train_089", "text": "да, это Япония. а сам город может быть Киото?", "labels": ["POSITIVE", "HINT", "HYPOTHESIS"]}
+{"id": "train_090", "text": "сняли сбоку просто", "labels": ["NEW_ANGLE"]}
+{"id": "train_091", "text": "что-то долго грузится у меня", "labels": ["OTHER"]}
+{"id": "train_092", "text": "другой ракурс. посмотри на табличку на двери", "labels": ["NEW_ANGLE", "HINT"]}
+{"id": "train_093", "text": "верно, вывеска на испанском", "labels": ["POSITIVE", "HINT"]}
+{"id": "train_094", "text": "щас скрин отправлю", "labels": ["PHOTO_OFFER"]}
+{"id": "train_095", "text": "Давай переключимся на вторую локацию", "labels": ["NEW_PLACE"]}
+{"id": "train_096", "text": "я бы сказала что это Ницца", "labels": ["HYPOTHESIS"]}
+{"id": "train_097", "text": "сек, фото загружу", "labels": ["PHOTO_OFFER"]}
+{"id": "train_098", "text": "нет, может это все-таки Кипр?", "labels": ["NEGATIVE", "HYPOTHESIS"]}
+{"id": "train_099", "text": "нужна вторая фотография? у меня есть", "labels": ["PHOTO_OFFER"]}
+{"id": "train_100", "text": "что за песня играет", "labels": ["OTHER"]}
+{"id": "train_101", "text": "есть фотка получше, надо?", "labels": ["PHOTO_OFFER"]}
+{"id": "train_102", "text": "мимо, ладно. поищем лучше другой парк", "labels": ["NEGATIVE", "NEW_PLACE"]}
+{"id": "train_103", "text": "да, страну ты угадал. а может это Осака?", "labels": ["POSITIVE", "HYPOTHESIS"]}
+{"id": "train_104", "text": "точно. так, теперь ищем другое кафе", "labels": ["POSITIVE", "NEW_PLACE"]}
+{"id": "train_105", "text": "под другим углом", "labels": ["NEW_ANGLE"]}
+{"id": "train_106", "text": "не знаю, у меня была мысль про Дубай", "labels": ["HYPOTHESIS"]}
+{"id": "train_107", "text": "это не Сочи", "labels": ["NEGATIVE"]}
+{"id": "train_108", "text": "мимо", "labels": ["NEGATIVE"]}
+{"id": "train_109", "text": "это все один двор просто вечером", "labels": ["NEW_ANGLE"]}
+{"id": "train_110", "text": "потом там склейка и они уже в другом городе", "labels": ["NEW_PLACE"]}
+{"id": "train_111", "text": "еще фотку кинуть?", "labels": ["PHOTO_OFFER"]}
+{"id": "train_112", "text": "снято недалеко от Вены, это точно знаю", "labels": ["HINT"]}
+{"id": "train_113", "text": "все равно не то. а если я скину оригинал?", "labels": ["NEGATIVE", "PHOTO_OFFER"]}
+{"id": "train_114", "text": "ага! у меня еще один город на очереди, поищем?", "labels": ["POSITIVE", "NEW_PLACE"]}
+{"id": "train_115", "text": "привет", "labels": ["OTHER"]}
+{"id": "train_116", "text": "если это Париж то где? сзади видна башня", "labels": ["HINT", "HYPOTHESIS"]}
+{"id": "train_117", "text": "угадал! хочешь покажу оригинал фото?", "labels": ["POSITIVE", "PHOTO_OFFER"]}
+{"id": "train_118", "text": "снято на Бали", "labels": ["HINT"]}
+{"id": "train_119", "text": "нет, тот же самый двор", "labels": ["NEGATIVE", "NEW_ANGLE"]}
+{"id": "train_120", "text": "я этот же дом сбоку снимал, могу скинуть", "labels": ["NEW_ANGLE", "PHOTO_OFFER"]}
+{"id": "train_121", "text": "это вокзал", "labels": ["HINT"]}
+{"id": "train_122", "text": "ну ты даешь, с первого раза угадал", "labels": ["POSITIVE"]}
+{"id": "train_123", "text": "в описании под рилсом стоит Анталья", "labels": ["HINT"]}
+{"id": "train_124", "text": "ракуср другой тут", "labels": ["NEW_ANGLE"]}
+{"id": "train_125", "text": "посмотри на балконы, мне кажется это Тбилиси", "labels": ["HINT", "HYPOTHESIS"]}
+{"id": "train_126", "text": "не то место совсем", "labels": ["NEGATIVE"]}
+{"id": "train_127", "text": "нашли наконец-то", "labels": ["POSITIVE"]}
+{"id": "train_128", "text": "теперь другую кафешку давай", "labels": ["NEW_PLACE"]}
+{"id": "train_129", "text": "тот же самый фонтан, я его обошла", "labels": ["NEW_ANGLE"]}
+{"id": "train_130", "text": "переведи на русский", "labels": ["OTHER"]}
+{"id": "train_131", "text": "нет, щас я другой скрин поищу и пришлю", "labels": ["NEGATIVE", "PHOTO_OFFER"]}
+{"id": "train_132", "text": "в точку", "labels": ["POSITIVE"]}
+{"id": "train_133", "text": "неа там вывеска справа, я тебе сейчас ее пришлю", "labels": ["NEGATIVE", "PHOTO_OFFER", "HINT"]}
+{"id": "train_134", "text": "могу прислать фотку", "labels": ["PHOTO_OFFER"]}
+{"id": "train_135", "text": "теперь найди другой ресторан, он тоже в Анкаре", "labels": ["NEW_PLACE", "HINT"]}
+{"id": "train_136", "text": "я фотку скину сейчас, это уже новое место", "labels": ["NEW_PLACE", "PHOTO_OFFER"]}
+{"id": "train_137", "text": "не угадал, а если это где-то в Таиланде?", "labels": ["NEGATIVE", "HYPOTHESIS"]}
+{"id": "train_138", "text": "погоди уже отправляю фото", "labels": ["PHOTO_OFFER"]}
+{"id": "train_139", "text": "а фото обязательно?", "labels": ["OTHER"]}
+{"id": "train_140", "text": "тут вообще другой остров", "labels": ["NEW_PLACE"]}
+{"id": "train_141", "text": "на втором фото уже другая деревня, это на границе с Испанией", "labels": ["NEW_PLACE", "HINT"]}
+{"id": "train_142", "text": "второй скрин с того же места", "labels": ["NEW_ANGLE"]}
+{"id": "train_143", "text": "это вообще не там", "labels": ["NEGATIVE"]}
+{"id": "train_144", "text": "на табличке вроде 14 или 17", "labels": ["HINT"]}
+{"id": "train_145", "text": "теперь другой отель попробуем найти?", "labels": ["NEW_PLACE"]}
+{"id": "train_146", "text": "из подсказок только то что это юг Италии", "labels": ["HINT"]}
+{"id": "train_147", "text": "могу прислать скрин другого места?", "labels": ["NEW_PLACE", "PHOTO_OFFER"]}
+{"id": "train_148", "text": "да", "labels": ["POSITIVE"]}
+{"id": "train_149", "text": "точно не Казань, глянь на флаг на здании", "labels": ["NEGATIVE", "HINT"]}
+{"id": "train_150", "text": "попробуй заново", "labels": ["OTHER"]}
+{"id": "train_151", "text": "может все-таки Питер? сзади виден разводной мост", "labels": ["HINT", "HYPOTHESIS"]}
+{"id": "train_152", "text": "это оттуда же кадр", "labels": ["NEW_ANGLE"]}
+{"id": "train_153", "text": "не то, посмотри на окна", "labels": ["NEGATIVE", "HINT"]}
+{"id": "train_154", "text": "у меня еще фотки есть", "labels": ["PHOTO_OFFER"]}
+{"id": "train_155", "text": "правильно понял, тут с другой стороны снято", "labels": ["POSITIVE", "NEW_ANGLE"]}
+{"id": "train_156", "text": "город да, район нет", "labels": ["POSITIVE", "NEGATIVE"]}
+{"id": "train_157", "text": "нет ну какой Париж", "labels": ["NEGATIVE"]}
+{"id": "train_158", "text": "ага, оно", "labels": ["POSITIVE"]}
+{"id": "train_159", "text": "мне почему то Египет сразу в голову пришел", "labels": ["HYPOTHESIS"]}
+{"id": "train_160", "text": "это одна и та же локация", "labels": ["NEW_ANGLE"]}
+{"id": "train_161", "text": "щас кину с другого угла", "labels": ["NEW_ANGLE", "PHOTO_OFFER"]}
+{"id": "train_162", "text": "на стене плитка синяя. вдруг это тот вокзал в Порту?", "labels": ["HINT", "HYPOTHESIS"]}
+{"id": "train_163", "text": "сохрани мне это куда-нибудь", "labels": ["OTHER"]}
+{"id": "train_164", "text": "это в Китае, щас еще кадр кину", "labels": ["PHOTO_OFFER", "HINT"]}
+{"id": "train_165", "text": "я могу еще пару кадров вытащить", "labels": ["PHOTO_OFFER"]}
+{"id": "train_166", "text": "угу, на обоих кадрах одна и та же площадь", "labels": ["POSITIVE", "NEW_ANGLE"]}
+{"id": "train_167", "text": "разве это не в Швейцарии?", "labels": ["HYPOTHESIS"]}
+{"id": "train_168", "text": "обрати внимание на цвет такси", "labels": ["HINT"]}
+{"id": "train_169", "text": "сейчас пришлю как это выглядит с обратной стороны", "labels": ["NEW_ANGLE", "PHOTO_OFFER"]}
+{"id": "train_170", "text": "а в ноябре там холодно?", "labels": ["OTHER"]}
+{"id": "train_171", "text": "да нет же, промахнулся", "labels": ["NEGATIVE"]}
+{"id": "train_172", "text": "не хочу больше искать", "labels": ["NEGATIVE"]}
+{"id": "train_173", "text": "у меня еще фотка оттуда же, слева виден маяк", "labels": ["NEW_ANGLE", "PHOTO_OFFER", "HINT"]}
+{"id": "train_174", "text": "не угадал к сожалению", "labels": ["NEGATIVE"]}
+{"id": "train_175", "text": "глянь налево там минарет", "labels": ["HINT"]}
+{"id": "train_176", "text": "это в Марокко?", "labels": ["HYPOTHESIS"]}
+{"id": "train_177", "text": "да с мостом все так, только башню ты перепутал", "labels": ["POSITIVE", "NEGATIVE"]}
+{"id": "train_178", "text": "да там внизу еще флаг, правильно заметил", "labels": ["POSITIVE", "HINT"]}
+{"id": "train_179", "text": "могу скинуть фотку целиком", "labels": ["PHOTO_OFFER"]}
+{"id": "train_180", "text": "да, сейчас фотку скину", "labels": ["POSITIVE", "PHOTO_OFFER"]}
+{"id": "train_181", "text": "покажешь на карте?", "labels": ["OTHER"]}
+{"id": "train_182", "text": "а ты флаг справа заметил?", "labels": ["HINT"]}
+{"id": "train_183", "text": "что если это парк Гуэль", "labels": ["HYPOTHESIS"]}
+{"id": "train_184", "text": "место угадал, а название написал неправильно", "labels": ["POSITIVE", "NEGATIVE"]}
+{"id": "train_185", "text": "проверь мою версию, вдруг это Бурса", "labels": ["HYPOTHESIS"]}
+{"id": "train_186", "text": "либо Мадрид либо Валенсия, я не уверена", "labels": ["HYPOTHESIS"]}
+{"id": "train_187", "text": "у меня есть общий план того же здания", "labels": ["NEW_ANGLE", "PHOTO_OFFER"]}
+{"id": "train_188", "text": "не, давай на этом закончим", "labels": ["NEGATIVE"]}
+{"id": "train_189", "text": "этот же пляж но сверху", "labels": ["NEW_ANGLE"]}
+{"id": "train_190", "text": "неее, это не он", "labels": ["NEGATIVE"]}
+{"id": "train_191", "text": "внизу озеро, не море", "labels": ["HINT"]}
+{"id": "train_192", "text": "как мне туда доехать от аэропорта?", "labels": ["OTHER"]}
+{"id": "train_193", "text": "там на плакате текст на двух языках, мб это Монреаль", "labels": ["HINT", "HYPOTHESIS"]}
+{"id": "train_194", "text": "там же видно логотип отеля!", "labels": ["HINT"]}
+{"id": "train_195", "text": "ну и где в итоге", "labels": ["OTHER"]}
+{"id": "train_196", "text": "все верно, просто ракурс другой", "labels": ["POSITIVE", "NEW_ANGLE"]}
+{"id": "train_197", "text": "ага, есть у меня еще скрин", "labels": ["POSITIVE", "PHOTO_OFFER"]}
+{"id": "train_198", "text": "тот же пляж есть на фотке сверху, прислать?", "labels": ["NEW_ANGLE", "PHOTO_OFFER"]}
+{"id": "train_199", "text": "по-моему это Сеул", "labels": ["HYPOTHESIS"]}
+{"id": "train_200", "text": "это уже не там, тут другой пляж", "labels": ["NEW_PLACE"]}
+{"id": "train_201", "text": "нет это не там. глянь на трамвай, похоже на Милан", "labels": ["NEGATIVE", "HINT", "HYPOTHESIS"]}
+{"id": "train_202", "text": "тут красная телефонная будка, может Лондон?", "labels": ["HINT", "HYPOTHESIS"]}
+{"id": "train_203", "text": "могу закинуть фотку без надписей", "labels": ["PHOTO_OFFER"]}
+{"id": "train_204", "text": "ракурс поменялся", "labels": ["NEW_ANGLE"]}
+{"id": "train_205", "text": "именно этот", "labels": ["POSITIVE"]}
+{"id": "train_206", "text": "второй отель тоже поищем? у меня есть его фото", "labels": ["NEW_PLACE", "PHOTO_OFFER"]}
+{"id": "train_207", "text": "угу", "labels": ["POSITIVE"]}
+{"id": "train_208", "text": "да, все три фотки оттуда же", "labels": ["POSITIVE", "NEW_ANGLE"]}
+{"id": "train_209", "text": "да давай новое место", "labels": ["POSITIVE", "NEW_PLACE"]}
+{"id": "train_210", "text": "есть еще один скрин", "labels": ["PHOTO_OFFER"]}
+{"id": "train_211", "text": "в каком смысле", "labels": ["OTHER"]}
+{"id": "train_212", "text": "забудь пока про этот дом, найди мне другой", "labels": ["NEW_PLACE"]}
+{"id": "train_213", "text": "там снизу адрес, сейчас скину крупнее", "labels": ["PHOTO_OFFER", "HINT"]}
+{"id": "train_214", "text": "подожди нашла еще один скрин с того же места", "labels": ["NEW_ANGLE", "PHOTO_OFFER"]}
+{"id": "train_215", "text": "скинь геолокацию плиз", "labels": ["OTHER"]}
+{"id": "train_216", "text": "Это все еще тот же отель, тут уже изнутри", "labels": ["NEW_ANGLE"]}
+{"id": "train_217", "text": "на фото горы, так что с городом ты промахнулся", "labels": ["NEGATIVE", "HINT"]}
+{"id": "train_218", "text": "у входа вроде два льва стоят", "labels": ["HINT"]}
+{"id": "train_219", "text": "неа там вообще нет такого купола", "labels": ["NEGATIVE", "HINT"]}
+{"id": "train_220", "text": "другой ракурс", "labels": ["NEW_ANGLE"]}
+{"id": "train_221", "text": "страну верно определил, но это не тот город", "labels": ["POSITIVE", "NEGATIVE"]}
+{"id": "train_222", "text": "не Амстердам случайно?", "labels": ["HYPOTHESIS"]}
+{"id": "train_223", "text": "это другая локация", "labels": ["NEW_PLACE"]}
+{"id": "train_224", "text": "не угдал, это остров", "labels": ["NEGATIVE", "HINT"]}
+{"id": "train_225", "text": "блин как ты это делаешь 😅", "labels": ["OTHER"]}
+{"id": "train_226", "text": "точно угадал, а я час искала", "labels": ["POSITIVE"]}
+{"id": "train_227", "text": "ахаха", "labels": ["OTHER"]}
+{"id": "train_228", "text": "могу прислать фотку где вывеска целиком", "labels": ["PHOTO_OFFER", "HINT"]}
+{"id": "train_229", "text": "есть какие нибудь еще варианты?", "labels": ["OTHER"]}
+{"id": "train_230", "text": "место то же самое", "labels": ["NEW_ANGLE"]}
+{"id": "train_231", "text": "спасибо", "labels": ["OTHER"]}
+{"id": "train_232", "text": "а следущее место поможешь найти?", "labels": ["NEW_PLACE"]}
+{"id": "train_233", "text": "Отправить оригинал?", "labels": ["PHOTO_OFFER"]}
+{"id": "train_234", "text": "хочешь обрежу и пришлю покрупнее?", "labels": ["PHOTO_OFFER"]}
+{"id": "train_235", "text": "ой, я сначала согласилась, а это все-таки не то", "labels": ["NEGATIVE"]}
+{"id": "train_236", "text": "нашла еще кадр из этого видео", "labels": ["PHOTO_OFFER"]}
+{"id": "train_237", "text": "с городом согласна, думаю это где-то в районе Бешикташа", "labels": ["POSITIVE", "HYPOTHESIS"]}
+{"id": "train_238", "text": "ты тут?", "labels": ["OTHER"]}
+{"id": "train_239", "text": "за деревьями вода видна", "labels": ["HINT"]}
+{"id": "train_240", "text": "ага, ищем новую локацию, скрин уже отправляю", "labels": ["POSITIVE", "NEW_PLACE", "PHOTO_OFFER"]}
+{"id": "train_241", "text": "фото прислать или так понятно?", "labels": ["PHOTO_OFFER"]}
+{"id": "train_242", "text": "блин, опять мимо :(", "labels": ["NEGATIVE"]}
+{"id": "train_243", "text": "неа, это все еще та же локация", "labels": ["NEGATIVE", "NEW_ANGLE"]}
+{"id": "train_244", "text": "можем к следующему месту перейти?", "labels": ["NEW_PLACE"]}
+{"id": "train_245", "text": "нет, это уже совсем другое место", "labels": ["NEGATIVE", "NEW_PLACE"]}
+{"id": "train_246", "text": "нет", "labels": ["NEGATIVE"]}
+{"id": "train_247", "text": "на обоих фото один мост", "labels": ["NEW_ANGLE"]}
+{"id": "train_248", "text": "да, с этим разобрались. хочу еще один пляж найти", "labels": ["POSITIVE", "NEW_PLACE"]}
+{"id": "train_249", "text": "давай с нуля, у меня вообще другая локация", "labels": ["NEW_PLACE"]}
+{"id": "train_250", "text": "красиво очень", "labels": ["OTHER"]}
+{"id": "train_251", "text": "хочу, давай", "labels": ["POSITIVE"]}
+{"id": "train_252", "text": "даа я как раз про него", "labels": ["POSITIVE"]}
+{"id": "train_253", "text": "не знаю", "labels": ["OTHER"]}
+{"id": "train_254", "text": "там дальше разворачивается камера, щас пришлю второй ракурс", "labels": ["NEW_ANGLE", "PHOTO_OFFER"]}
+{"id": "train_255", "text": "можт в Перу?", "labels": ["HYPOTHESIS"]}
+{"id": "train_256", "text": "ну почти. с отелем ошибся, а пляж правильно назвал", "labels": ["POSITIVE", "NEGATIVE"]}
+{"id": "train_257", "text": "кажется где-то рядом с Измиром", "labels": ["HYPOTHESIS"]}
+{"id": "train_258", "text": "вроде похоже было, но нет", "labels": ["NEGATIVE"]}
+{"id": "train_259", "text": "все правильно, можно я теперь про другой отель спрошу?", "labels": ["POSITIVE", "NEW_PLACE"]}
+{"id": "train_260", "text": "там же", "labels": ["NEW_ANGLE"]}
+{"id": "train_261", "text": "ты ошибся, в описании написано что это в Чили", "labels": ["NEGATIVE", "HINT"]}
+{"id": "train_262", "text": "неа", "labels": ["NEGATIVE"]}
+{"id": "train_263", "text": "Барселона?", "labels": ["HYPOTHESIS"]}
+{"id": "train_264", "text": "а можно по видео найти?", "labels": ["OTHER"]}
+{"id": "train_265", "text": "🤔", "labels": ["OTHER"]}
+{"id": "train_266", "text": "а можно новое место поискать?", "labels": ["NEW_PLACE"]}
+{"id": "train_267", "text": "спасибо это оно) а давай еще новую локацию", "labels": ["POSITIVE", "NEW_PLACE"]}
+{"id": "train_268", "text": "неа, присмотрись к указателю, может это Белград?", "labels": ["NEGATIVE", "HINT", "HYPOTHESIS"]}
+{"id": "train_269", "text": "да правильно! я тебе сейчас скину фотку другого места", "labels": ["POSITIVE", "NEW_PLACE", "PHOTO_OFFER"]}
+{"id": "train_270", "text": "почему именно этот вариант?", "labels": ["OTHER"]}
+{"id": "train_271", "text": "приблизь там номер трамвая видно", "labels": ["HINT"]}
+{"id": "train_272", "text": "я просто отошла подальше, локация та же", "labels": ["NEW_ANGLE"]}
+{"id": "train_273", "text": "скинуть еще кадр? по-моему это Венеция", "labels": ["PHOTO_OFFER", "HYPOTHESIS"]}
+{"id": "train_274", "text": "еще раз проверь пожалуйста", "labels": ["OTHER"]}
+{"id": "train_275", "text": "не угадал, на ценнике лиры. может где-то в турции?", "labels": ["NEGATIVE", "HINT", "HYPOTHESIS"]}
+{"id": "train_276", "text": "все там же, это общий план", "labels": ["NEW_ANGLE"]}
+{"id": "train_277", "text": "так и есть", "labels": ["POSITIVE"]}
+{"id": "train_278", "text": "а вдруг это вокзал в Антверпене", "labels": ["HYPOTHESIS"]}
+{"id": "train_279", "text": "нет, там за спиной у нее море", "labels": ["NEGATIVE", "HINT"]}
+{"id": "train_280", "text": "у них там левостороннее движение", "labels": ["HINT"]}
+{"id": "train_281", "text": "нет давай уже другое место", "labels": ["NEGATIVE", "NEW_PLACE"]}
+{"id": "train_282", "text": "опять мимо, у меня есть другой ракурс", "labels": ["NEGATIVE", "NEW_ANGLE", "PHOTO_OFFER"]}
+{"id": "train_283", "text": "может тебе еще одну картинку отправить?", "labels": ["PHOTO_OFFER"]}
+{"id": "train_284", "text": "это прям оно, спасибо тебе", "labels": ["POSITIVE"]}
+{"id": "train_285", "text": "хочешь еще фотку оттуда же?", "labels": ["NEW_ANGLE", "PHOTO_OFFER"]}
+{"id": "train_286", "text": "там нет гор, просто облака", "labels": ["HINT"]}
+{"id": "train_287", "text": "по левому краю кадра еще кусочек башни", "labels": ["HINT"]}
+{"id": "train_288", "text": "хочу поискать еще одно место", "labels": ["NEW_PLACE"]}
+{"id": "train_289", "text": "да, а по чему ты понял?", "labels": ["POSITIVE"]}
+{"id": "train_290", "text": "ой я думала другое, но ты был прав", "labels": ["POSITIVE"]}
+{"id": "train_291", "text": "не угадал, переключаемся на новую локацию", "labels": ["NEGATIVE", "NEW_PLACE"]}
+{"id": "train_292", "text": "давай следующий пляж", "labels": ["NEW_PLACE"]}
+{"id": "train_293", "text": "похоже на Японию, вон там иероглифы на двери", "labels": ["HINT", "HYPOTHESIS"]}
+{"id": "train_294", "text": "а еще одно место сможешь найти по скрину?", "labels": ["NEW_PLACE"]}
+{"id": "train_295", "text": "только камера повернулась", "labels": ["NEW_ANGLE"]}
+{"id": "train_296", "text": "вот эта белая штука внизу это паром))", "labels": ["HINT"]}
+{"id": "train_297", "text": "внизу вывеска круглосуточной аптеки", "labels": ["HINT"]}
+{"id": "train_298", "text": "а это не тот самый мост во Флоренции?", "labels": ["HYPOTHESIS"]}
+{"id": "train_299", "text": "сравнила с картой, все совпадает", "labels": ["POSITIVE"]}
+{"id": "train_300", "text": "новая локация, с прошлой никак не связана", "labels": ["NEW_PLACE"]}
+{"id": "train_301", "text": "на крыше нет креста", "labels": ["HINT"]}
+{"id": "train_302", "text": "тут нет ни деревьев ни травы", "labels": ["HINT"]}
+{"id": "train_303", "text": "на здании нет номера", "labels": ["HINT"]}
+{"id": "train_304", "text": "там нет никаких машин, только велики", "labels": ["HINT"]}
+{"id": "train_305", "text": "у входа нет ступенек", "labels": ["HINT"]}
+{"id": "train_306", "text": "там вроде нет перил на мосту", "labels": ["HINT"]}
+{"id": "train_307", "text": "кстати в кадре нет людей", "labels": ["HINT"]}
+{"id": "train_308", "text": "на табличке нет букв, одни цифры", "labels": ["HINT"]}
+{"id": "train_309", "text": "нет фонтанов на площади, только скамейки", "labels": ["HINT"]}
+{"id": "train_310", "text": "у автобуса сзади номера нет", "labels": ["HINT"]}
+{"id": "train_311", "text": "там вывеска не на английском", "labels": ["HINT"]}
+{"id": "train_312", "text": "я вижу текст на двери, написано не кириллицей", "labels": ["HINT"]}
+{"id": "train_313", "text": "обрати внимание, руль не слева", "labels": ["HINT"]}
+{"id": "train_314", "text": "а там в углу не елка а пальма", "labels": ["HINT"]}
+{"id": "train_315", "text": "буквы на знаке не латинские", "labels": ["HINT"]}
+{"id": "train_316", "text": "вижу красные кабинки над водой", "labels": ["HINT"]}
+{"id": "train_317", "text": "это фото не днем сделано, уже темно", "labels": ["HINT"]}
+{"id": "train_318", "text": "смотри, часы на башне не работают", "labels": ["HINT"]}
+{"id": "train_319", "text": "это точно не он", "labels": ["NEGATIVE"]}
+{"id": "train_320", "text": "ну это не Лион, я там живу", "labels": ["NEGATIVE"]}
+{"id": "train_321", "text": "нет, этот город сразу исключаем", "labels": ["NEGATIVE"]}
+{"id": "train_322", "text": "нет не в Бельгии", "labels": ["NEGATIVE"]}
+{"id": "train_323", "text": "точно не Милан", "labels": ["NEGATIVE"]}
+{"id": "train_324", "text": "да нет, это даже не рядом", "labels": ["NEGATIVE"]}
+{"id": "train_325", "text": "нет, не надо еще искать", "labels": ["NEGATIVE"]}
+{"id": "train_326", "text": "не угадала ты", "labels": ["NEGATIVE"]}
+{"id": "train_327", "text": "нет, там ведь нет ни одной высотки", "labels": ["NEGATIVE", "HINT"]}
+{"id": "train_328", "text": "не то, глянь на машину справа", "labels": ["NEGATIVE", "HINT"]}
+{"id": "train_329", "text": "ты не угадал, посмотри на герб на стене", "labels": ["NEGATIVE", "HINT"]}
+{"id": "train_330", "text": "нет, я вижу за ним колесо обозрения", "labels": ["NEGATIVE", "HINT"]}
+{"id": "train_331", "text": "неа, скорее всего это Скопье", "labels": ["NEGATIVE", "HYPOTHESIS"]}
+{"id": "train_332", "text": "нет, а не в Грузии ли это?", "labels": ["NEGATIVE", "HYPOTHESIS"]}
+{"id": "train_333", "text": "с районом да а с улицей нет", "labels": ["POSITIVE", "NEGATIVE"]}
+{"id": "train_334", "text": "собор ты угадал а мост нет", "labels": ["POSITIVE", "NEGATIVE"]}
+{"id": "train_335", "text": "вижу белые домики с голубыми крышами. может Санторини?", "labels": ["HINT", "HYPOTHESIS"]}
+{"id": "train_336", "text": "там нет песка, везде камни. это не в Крыму случайно?", "labels": ["HINT", "HYPOTHESIS"]}
+{"id": "train_337", "text": "в кадре двухэтажный автобус, это не Лондон?", "labels": ["HINT", "HYPOTHESIS"]}
+{"id": "train_338", "text": "я вижу колесо обозрения, а может это Вена", "labels": ["HINT", "HYPOTHESIS"]}
+{"id": "train_339", "text": "на стене рисунок кота. похоже на Стамбул?", "labels": ["HINT", "HYPOTHESIS"]}
+{"id": "train_340", "text": "вон флаг на балконе, это случайно не Брюгге?", "labels": ["HINT", "HYPOTHESIS"]}
+{"id": "train_341", "text": "на этом фото не видно таблички, могу скинуть стоп-кадр", "labels": ["PHOTO_OFFER", "HINT"]}
+{"id": "train_342", "text": "на значке нет текста, щас покажу поближе", "labels": ["PHOTO_OFFER", "HINT"]}
+{"id": "train_343", "text": "скрина нет, могу фото прислать", "labels": ["PHOTO_OFFER"]}
+{"id": "train_344", "text": "я не обрезала, отправить как есть?", "labels": ["PHOTO_OFFER"]}
+{"id": "train_345", "text": "можно координаты?", "labels": ["OTHER"]}
+{"id": "train_346", "text": "а как ты ищешь по картинке?", "labels": ["OTHER"]}
+{"id": "train_347", "text": "скинешь ссылку на это место?", "labels": ["OTHER"]}
+{"id": "train_348", "text": "а где открыть карту", "labels": ["OTHER"]}
+{"id": "train_349", "text": "как понять что ты нашел именно то здание?", "labels": ["OTHER"]}
+{"id": "train_350", "text": "почему ты так решил?", "labels": ["OTHER"]}
+{"id": "train_351", "text": "не могу загрузить видео", "labels": ["OTHER"]}
+{"id": "train_352", "text": "фоток больше нет", "labels": ["OTHER"]}
+{"id": "train_353", "text": "я не успел сохранить ролик", "labels": ["OTHER"]}
+{"id": "train_354", "text": "нет у меня других кадров", "labels": ["OTHER"]}
+{"id": "train_355", "text": "я ничего больше не снимала", "labels": ["OTHER"]}
+{"id": "train_356", "text": "а где это у тебя сохраняется?", "labels": ["OTHER"]}
+{"id": "train_357", "text": "не получается перейти по ссылке", "labels": ["OTHER"]}
+{"id": "train_358", "text": "у меня нет исходника", "labels": ["OTHER"]}
+{"id": "train_359", "text": "понятно, спасибо за помощь", "labels": ["OTHER"]}
+{"id": "train_360", "text": "как это работает вообще?", "labels": ["OTHER"]}
+{"id": "train_361", "text": "можно адрес по-английски написать?", "labels": ["OTHER"]}
+{"id": "train_362", "text": "а ты можешь отмечать точки на карте?", "labels": ["OTHER"]}
